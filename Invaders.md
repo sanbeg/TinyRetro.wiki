@@ -1,4 +1,4 @@
-Space Invaders attack, from https://www.tinyjoypad.com/tinyjoypad_attiny85
+_Tiny Invaders_, from https://www.tinyjoypad.com/tinyjoypad_attiny85
 
 ## Controls
 
